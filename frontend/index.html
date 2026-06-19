@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DebugStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <h1>DebugStore</h1>
+        <p>Java Spring Boot + Frontend Project</p>
+
+        <button type="button" onclick="checkHealth()">Check Backend</button>
+        <p id="healthResult"></p>
+
+        <h2>Add Product</h2>
+        <label for="name">Product name</label>
+        <input id="name" maxlength="255" placeholder="Product name" required>
+        <label for="price">Price</label>
+        <input id="price" type="number" min="0" step="0.01" placeholder="Price" required>
+        <label for="quantity">Quantity</label>
+        <input id="quantity" type="number" min="1" step="1" placeholder="Quantity" required>
+        <button type="button" onclick="addProduct()">Add</button>
+
+        <h2>Search</h2>
+        <label for="searchBox">Search product</label>
+        <input id="searchBox" maxlength="255" placeholder="Search product">
+        <button type="button" onclick="searchProducts()">Search</button>
+        <button type="button" onclick="loadProducts()">Reset</button>
+
+        <h2>Products</h2>
+        <div id="products"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
